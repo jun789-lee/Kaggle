@@ -1,0 +1,3 @@
+timestamp,features,model,cv_brier,val2022,val2023,val2024,val2025,note
+2026-03-16 16:41,seed+winrate+elo+massey+effic+glm+tourney,lgbm,0.17868,0.19864,0.21729,0.16682,0.13197,
+2026-03-16 16:42,seed+winrate+elo+massey+effic+glm+tourney,lgbm,0.17537,0.18726,0.21481,0.16554,0.13387,

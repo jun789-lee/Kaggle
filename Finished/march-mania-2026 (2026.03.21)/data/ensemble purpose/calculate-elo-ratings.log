@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":9.524903916,"data":"Men's Ratings\n"}
+,{"stream_name":"stderr","time":10.127009399,"data":"\r  0%|          | 0/201162 [00:00\u003c?, ?it/s]\r 19%|█▊        | 37661/201162 [00:00\u003c00:00, 376566.37it/s]\r 38%|███▊      | 76155/201162 [00:00\u003c00:00, 381471.15it/s]\r 57%|█████▋    | 114825/201162 [00:00\u003c00:00, 383843.74it/s]\r 76%|███████▋  | 153538/201162 [00:00\u003c00:00, 385126.33it/s]\r 95%|█████████▌| 192051/201162 [00:00\u003c00:00, 381816.41it/s]\r100%|██████████| 201162/201162 [00:00\u003c00:00, 381059.62it/s]\n"}
+,{"stream_name":"stdout","time":10.281782339,"data":"=== Brier Score: 0.18700 (Only  Tournaments) ===\n"}
+,{"stream_name":"stdout","time":13.895408768,"data":"Women's Ratings\n"}
+,{"stream_name":"stderr","time":14.307652748,"data":"\r  0%|          | 0/144224 [00:00\u003c?, ?it/s]\r 26%|██▌       | 37194/144224 [00:00\u003c00:00, 371910.21it/s]\r 53%|█████▎    | 76580/144224 [00:00\u003c00:00, 384800.59it/s]\r 80%|███████▉  | 115061/144224 [00:00\u003c00:00, 384666.45it/s]\r100%|██████████| 144224/144224 [00:00\u003c00:00, 382657.12it/s]\n"}
+,{"stream_name":"stdout","time":14.488751692,"data":"=== Brier Score: 0.14709 (Only  Tournaments) ===\n"}
+,{"stream_name":"stderr","time":21.339743493,"data":"/opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=[\"remove_papermill_header.RemovePapermillHeader\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":21.339808864,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":21.348871557,"data":"[NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.\n"}
+,{"stream_name":"stderr","time":21.378080595,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":21.81621111,"data":"[NbConvertApp] Writing 124820 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23.510929477,"data":"/opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":23.510982903,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":23.514153736,"data":"[NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.\n"}
+,{"stream_name":"stderr","time":23.547788593,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":24.5088814,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":24.50893651,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":24.509600516,"data":"[NbConvertApp] Writing 325892 bytes to __results__.html\n"}
+]

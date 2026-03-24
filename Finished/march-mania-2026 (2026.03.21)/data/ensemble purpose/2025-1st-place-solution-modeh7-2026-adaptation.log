@@ -1,0 +1,140 @@
+[{"stream_name":"stderr","time":10.901012374,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.901088838,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.901093781,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.901096713,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.848440751,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.84850091,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.848509372,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.848514211,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":36.691190954,"data":"\r  0%|          | 0/23 [00:00\u003c?, ?season/s]\n"}
+,{"stream_name":"stderr","time":39.520089191,"data":"\r  0%|          | 0/23 [00:00\u003c?, ?season/s]\r  4%|▍         | 1/23 [00:02\u003c01:02,  2.83s/season]\n"}
+,{"stream_name":"stderr","time":42.572862077,"data":"\r  4%|▍         | 1/23 [00:02\u003c01:02,  2.83s/season]\r  9%|▊         | 2/23 [00:05\u003c01:02,  2.96s/season]\n"}
+,{"stream_name":"stderr","time":45.688640312,"data":"\r  9%|▊         | 2/23 [00:05\u003c01:02,  2.96s/season]\r 13%|█▎        | 3/23 [00:08\u003c01:00,  3.03s/season]\n"}
+,{"stream_name":"stderr","time":48.415995576,"data":"\r 13%|█▎        | 3/23 [00:08\u003c01:00,  3.03s/season]\r 17%|█▋        | 4/23 [00:11\u003c00:55,  2.91s/season]\n"}
+,{"stream_name":"stderr","time":51.377025088,"data":"\r 17%|█▋        | 4/23 [00:11\u003c00:55,  2.91s/season]\r 22%|██▏       | 5/23 [00:14\u003c00:52,  2.93s/season]\n"}
+,{"stream_name":"stderr","time":54.644825281,"data":"\r 22%|██▏       | 5/23 [00:14\u003c00:52,  2.93s/season]\r 26%|██▌       | 6/23 [00:17\u003c00:51,  3.04s/season]\n"}
+,{"stream_name":"stderr","time":57.891027851,"data":"\r 26%|██▌       | 6/23 [00:17\u003c00:51,  3.04s/season]\r 30%|███       | 7/23 [00:21\u003c00:49,  3.09s/season]\n"}
+,{"stream_name":"stderr","time":63.280610634,"data":"\r 30%|███       | 7/23 [00:21\u003c00:49,  3.09s/season]\r 35%|███▍      | 8/23 [00:26\u003c00:57,  3.84s/season]\n"}
+,{"stream_name":"stderr","time":69.570606736,"data":"\r 35%|███▍      | 8/23 [00:26\u003c00:57,  3.84s/season]\r 39%|███▉      | 9/23 [00:32\u003c01:04,  4.61s/season]\n"}
+,{"stream_name":"stderr","time":74.776233761,"data":"\r 39%|███▉      | 9/23 [00:32\u003c01:04,  4.61s/season]\r 43%|████▎     | 10/23 [00:38\u003c01:02,  4.79s/season]\n"}
+,{"stream_name":"stderr","time":80.004454648,"data":"\r 43%|████▎     | 10/23 [00:38\u003c01:02,  4.79s/season]\r 48%|████▊     | 11/23 [00:43\u003c00:59,  4.93s/season]\n"}
+,{"stream_name":"stderr","time":86.15557245,"data":"\r 48%|████▊     | 11/23 [00:43\u003c00:59,  4.93s/season]\r 52%|█████▏    | 12/23 [00:49\u003c00:58,  5.30s/season]\n"}
+,{"stream_name":"stderr","time":92.317584832,"data":"\r 52%|█████▏    | 12/23 [00:49\u003c00:58,  5.30s/season]\r 57%|█████▋    | 13/23 [00:55\u003c00:55,  5.54s/season]\n"}
+,{"stream_name":"stderr","time":98.884107652,"data":"\r 57%|█████▋    | 13/23 [00:55\u003c00:55,  5.54s/season]\r 61%|██████    | 14/23 [01:02\u003c00:52,  5.87s/season]\n"}
+,{"stream_name":"stderr","time":104.934443341,"data":"\r 61%|██████    | 14/23 [01:02\u003c00:52,  5.87s/season]\r 65%|██████▌   | 15/23 [01:08\u003c00:47,  5.92s/season]\n"}
+,{"stream_name":"stderr","time":110.691358618,"data":"\r 65%|██████▌   | 15/23 [01:08\u003c00:47,  5.92s/season]\r 70%|██████▉   | 16/23 [01:13\u003c00:41,  5.87s/season]\n"}
+,{"stream_name":"stderr","time":116.518046752,"data":"\r 70%|██████▉   | 16/23 [01:13\u003c00:41,  5.87s/season]\r 74%|███████▍  | 17/23 [01:19\u003c00:35,  5.86s/season]\n"}
+,{"stream_name":"stderr","time":119.836658082,"data":"\r 74%|███████▍  | 17/23 [01:19\u003c00:35,  5.86s/season]\r 78%|███████▊  | 18/23 [01:23\u003c00:25,  5.10s/season]\n"}
+,{"stream_name":"stderr","time":125.440293305,"data":"\r 78%|███████▊  | 18/23 [01:23\u003c00:25,  5.10s/season]\r 83%|████████▎ | 19/23 [01:28\u003c00:20,  5.23s/season]\n"}
+,{"stream_name":"stderr","time":132.21807667,"data":"\r 83%|████████▎ | 19/23 [01:28\u003c00:20,  5.23s/season]\r 87%|████████▋ | 20/23 [01:35\u003c00:17,  5.71s/season]\n"}
+,{"stream_name":"stderr","time":138.869824803,"data":"\r 87%|████████▋ | 20/23 [01:35\u003c00:17,  5.71s/season]\r 91%|█████████▏| 21/23 [01:42\u003c00:11,  6.00s/season]\n"}
+,{"stream_name":"stderr","time":144.756482657,"data":"\r 91%|█████████▏| 21/23 [01:42\u003c00:11,  6.00s/season]\r 96%|█████████▌| 22/23 [01:48\u003c00:05,  5.96s/season]\n"}
+,{"stream_name":"stderr","time":151.646972616,"data":"\r 96%|█████████▌| 22/23 [01:48\u003c00:05,  5.96s/season]\r100%|██████████| 23/23 [01:54\u003c00:00,  6.24s/season]\n"}
+,{"stream_name":"stderr","time":151.650480411,"data":"\r100%|██████████| 23/23 [01:54\u003c00:00,  6.24s/season]\r100%|██████████| 23/23 [01:54\u003c00:00,  5.00s/season]\n"}
+,{"stream_name":"stderr","time":151.671184409,"data":"\r100%|██████████| 23/23 [01:54\u003c00:00,  5.00s/season]\n"}
+,{"stream_name":"stderr","time":151.671226272,"data":"\n"}
+,{"stream_name":"stderr","time":151.672650795,"data":"\n"}
+,{"stream_name":"stdout","time":152.853632343,"data":"Seed AUC    : 0.811\n"}
+,{"stream_name":"stdout","time":152.853792043,"data":"Quality AUC : 0.829\n"}
+,{"stream_name":"stdout","time":153.037600994,"data":"2003 0.807 0.779 \n"}
+,{"stream_name":"stdout","time":153.037651178,"data":"2004 0.823 0.81 \n"}
+,{"stream_name":"stdout","time":153.037659083,"data":"2005 0.792 0.811 Q\n"}
+,{"stream_name":"stdout","time":153.037664357,"data":"2006 0.75 0.781 Q\n"}
+,{"stream_name":"stdout","time":153.037669317,"data":"2007 0.902 0.838 \n"}
+,{"stream_name":"stdout","time":153.037674784,"data":"2008 0.817 0.851 Q\n"}
+,{"stream_name":"stdout","time":153.037680505,"data":"2009 0.84 0.843 Q\n"}
+,{"stream_name":"stdout","time":153.037685757,"data":"2010 0.804 0.808 Q\n"}
+,{"stream_name":"stdout","time":153.037690786,"data":"2011 0.789 0.816 Q\n"}
+,{"stream_name":"stdout","time":153.037695952,"data":"2012 0.828 0.855 Q\n"}
+,{"stream_name":"stdout","time":153.037700884,"data":"2013 0.792 0.819 Q\n"}
+,{"stream_name":"stdout","time":153.037705887,"data":"2014 0.779 0.816 Q\n"}
+,{"stream_name":"stdout","time":153.037710378,"data":"2015 0.85 0.87 Q\n"}
+,{"stream_name":"stdout","time":153.037715038,"data":"2016 0.787 0.825 Q\n"}
+,{"stream_name":"stdout","time":153.037719284,"data":"2017 0.842 0.851 Q\n"}
+,{"stream_name":"stdout","time":153.037722728,"data":"2018 0.786 0.794 Q\n"}
+,{"stream_name":"stdout","time":153.037727344,"data":"2019 0.85 0.88 Q\n"}
+,{"stream_name":"stdout","time":153.03775261,"data":"2021 0.78 0.818 Q\n"}
+,{"stream_name":"stdout","time":153.037756651,"data":"2022 0.77 0.794 Q\n"}
+,{"stream_name":"stdout","time":153.037761215,"data":"2023 0.781 0.793 Q\n"}
+,{"stream_name":"stdout","time":153.037764592,"data":"2024 0.839 0.839 Q\n"}
+,{"stream_name":"stdout","time":153.037768429,"data":"2025 0.891 0.901 Q\n"}
+,{"stream_name":"stdout","time":153.121115358,"data":"Number of features 29\n"}
+,{"stream_name":"stdout","time":155.663403444,"data":"oof season 2003 mae: 8.907676581947696\n"}
+,{"stream_name":"stdout","time":157.34795502,"data":"oof season 2004 mae: 7.850258841201301\n"}
+,{"stream_name":"stdout","time":159.075244361,"data":"oof season 2005 mae: 7.827451793466592\n"}
+,{"stream_name":"stdout","time":160.805272342,"data":"oof season 2006 mae: 8.641590025705389\n"}
+,{"stream_name":"stdout","time":162.667727334,"data":"oof season 2007 mae: 7.63174070927392\n"}
+,{"stream_name":"stdout","time":164.39590805,"data":"oof season 2008 mae: 9.768654803046957\n"}
+,{"stream_name":"stdout","time":166.108921855,"data":"oof season 2009 mae: 9.067645764621233\n"}
+,{"stream_name":"stdout","time":167.763413536,"data":"oof season 2010 mae: 8.781448185992732\n"}
+,{"stream_name":"stdout","time":169.516903216,"data":"oof season 2011 mae: 9.659488679733382\n"}
+,{"stream_name":"stdout","time":171.200990559,"data":"oof season 2012 mae: 8.469928009057433\n"}
+,{"stream_name":"stdout","time":173.047714319,"data":"oof season 2013 mae: 9.909205865640686\n"}
+,{"stream_name":"stdout","time":174.705226125,"data":"oof season 2014 mae: 10.105722291805805\n"}
+,{"stream_name":"stdout","time":176.4005881,"data":"oof season 2015 mae: 7.89587005716868\n"}
+,{"stream_name":"stdout","time":178.159437035,"data":"oof season 2016 mae: 10.240107364779355\n"}
+,{"stream_name":"stdout","time":179.882497615,"data":"oof season 2017 mae: 9.866532317896844\n"}
+,{"stream_name":"stdout","time":181.58220986,"data":"oof season 2018 mae: 10.233050802909236\n"}
+,{"stream_name":"stdout","time":183.420934652,"data":"oof season 2019 mae: 8.943291953171038\n"}
+,{"stream_name":"stdout","time":185.198913203,"data":"oof season 2021 mae: 10.58636622873041\n"}
+,{"stream_name":"stdout","time":186.899903601,"data":"oof season 2022 mae: 10.601696230575541\n"}
+,{"stream_name":"stdout","time":188.593940399,"data":"oof season 2023 mae: 9.429882738292898\n"}
+,{"stream_name":"stdout","time":190.306899434,"data":"oof season 2024 mae: 9.522189939325092\n"}
+,{"stream_name":"stdout","time":191.987739529,"data":"oof season 2025 mae: 10.08637494096412\n"}
+,{"stream_name":"stdout","time":191.987782571,"data":"average mae: 9.273917005695743\n"}
+,{"stream_name":"stdout","time":192.435537794,"data":"brier: 0.16546961071164645\n"}
+,{"stream_name":"stdout","time":192.651560289,"data":"brier: 0.16546961071164645\n"}
+,{"stream_name":"stdout","time":192.651835022,"data":"2003 0.18124\n"}
+,{"stream_name":"stdout","time":192.651853182,"data":"2004 0.16787\n"}
+,{"stream_name":"stdout","time":192.651859191,"data":"2005 0.16623\n"}
+,{"stream_name":"stdout","time":192.651864433,"data":"2006 0.19309\n"}
+,{"stream_name":"stdout","time":192.651870853,"data":"2007 0.1418\n"}
+,{"stream_name":"stdout","time":192.651876082,"data":"2008 0.15587\n"}
+,{"stream_name":"stdout","time":192.651881094,"data":"2009 0.16175\n"}
+,{"stream_name":"stdout","time":192.651885996,"data":"2010 0.16604\n"}
+,{"stream_name":"stdout","time":192.651890698,"data":"2011 0.18104\n"}
+,{"stream_name":"stdout","time":192.651895282,"data":"2012 0.15301\n"}
+,{"stream_name":"stdout","time":192.651921768,"data":"2013 0.17484\n"}
+,{"stream_name":"stdout","time":192.651925734,"data":"2014 0.17739\n"}
+,{"stream_name":"stdout","time":192.651929705,"data":"2015 0.14323\n"}
+,{"stream_name":"stdout","time":192.651933334,"data":"2016 0.17546\n"}
+,{"stream_name":"stdout","time":192.651936957,"data":"2017 0.15984\n"}
+,{"stream_name":"stdout","time":192.651940505,"data":"2018 0.17737\n"}
+,{"stream_name":"stdout","time":192.651943883,"data":"2019 0.14081\n"}
+,{"stream_name":"stdout","time":192.651947664,"data":"2021 0.17965\n"}
+,{"stream_name":"stdout","time":192.651951154,"data":"2022 0.1901\n"}
+,{"stream_name":"stdout","time":192.651954851,"data":"2023 0.18185\n"}
+,{"stream_name":"stdout","time":192.651958883,"data":"2024 0.15522\n"}
+,{"stream_name":"stdout","time":192.651962613,"data":"2025 0.12198\n"}
+,{"stream_name":"stdout","time":241.587162562,"data":"0.8228195872113703\n"}
+,{"stream_name":"stdout","time":241.587236312,"data":"count    132133.000000\n"}
+,{"stream_name":"stdout","time":241.587243528,"data":"mean          0.822820\n"}
+,{"stream_name":"stdout","time":241.587248781,"data":"std           0.182660\n"}
+,{"stream_name":"stdout","time":241.587253684,"data":"min           0.010000\n"}
+,{"stream_name":"stdout","time":241.587259184,"data":"25%           0.716660\n"}
+,{"stream_name":"stdout","time":241.587263939,"data":"50%           0.894502\n"}
+,{"stream_name":"stdout","time":241.587268865,"data":"75%           0.965676\n"}
+,{"stream_name":"stdout","time":241.587273628,"data":"max           0.990000\n"}
+,{"stream_name":"stdout","time":241.587278331,"data":"Name: Pred, dtype: float64\n"}
+,{"stream_name":"stderr","time":245.600891464,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":245.600933759,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":245.836589983,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":245.836633655,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":246.68269187,"data":"/usr/local/lib/python3.12/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"remove_papermill_header.RemovePapermillHeader\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":246.682749519,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":246.73283488,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":247.219222765,"data":"[NbConvertApp] Writing 667842 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":250.501883526,"data":"/usr/local/lib/python3.12/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":250.501943288,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":250.539534493,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":251.985405712,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":251.985505327,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":251.986328566,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":251.987456752,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":251.987482872,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":251.987846196,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":251.98813974,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":251.988636052,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":251.989898254,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":251.989920626,"data":"[NbConvertApp] Writing 552115 bytes to __results__.html\n"}
+]
