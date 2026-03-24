@@ -1,0 +1,10 @@
+# Data files (too large for git)
+**/data/raw/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
